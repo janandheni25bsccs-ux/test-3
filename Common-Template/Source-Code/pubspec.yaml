@@ -1,0 +1,36 @@
+name: calendar_craft
+description: "CalendarCraft — a modern, offline-first calendar and planner."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  crypto: ^3.0.8
+  flutter_local_notifications: ^23.2.0
+  flutter_timezone: ^5.1.1
+  intl: ^0.20.3
+  material_ui: ^1.1.0
+  provider: ^6.1.6
+  shared_preferences: ^2.5.6
+  timezone: ^0.11.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: PlusJakartaSans
+      fonts:
+        - asset: assets/fonts/PlusJakartaSans-Variable.ttf
+    - family: InstrumentSerif
+      fonts:
+        - asset: assets/fonts/InstrumentSerif-Regular.ttf
+        - asset: assets/fonts/InstrumentSerif-Italic.ttf
+          style: italic
